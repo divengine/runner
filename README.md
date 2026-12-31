@@ -1,11 +1,11 @@
-# Divengine Runner
+# Divengine PHP Runner
 
 [![Latest Stable Version](https://poser.pugx.org/divengine/runner/v)](https://packagist.org/packages/divengine/runner)
 [![Total Downloads](https://poser.pugx.org/divengine/runner/downloads)](https://packagist.org/packages/divengine/runner)
 [![License](https://poser.pugx.org/divengine/runner/license)](https://packagist.org/packages/divengine/runner)
 [![PHP Version Require](https://poser.pugx.org/divengine/runner/require/php)](https://packagist.org/packages/divengine/runner)
 
-**Divengine Runner** is a lightweight PHP engine that executes flows of the
+**Divengine PHP Runner** is a lightweight PHP engine that executes flows of the
 [Sequential Flow Model (SFM)](https://github.com/rafageist/book-sequential-flow-model):
 ordered blocks of steps that share one mutable context array, with explicit
 `call`, `jump` and `pause` transitions.

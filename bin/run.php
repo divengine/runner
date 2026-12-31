@@ -1,7 +1,7 @@
 <?php
 
 /**
- * Divengine Runner command-line bootstrap.
+ * Divengine PHP Runner command-line bootstrap.
  *
  *     php vendor/divengine/runner/bin/run.php <flow> [options]
  *

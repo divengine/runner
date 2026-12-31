@@ -1,4 +1,4 @@
-# Divengine Runner Documentation
+# Divengine PHP Runner Documentation
 
 ## Book
 
@@ -29,7 +29,7 @@ python scripts/build_pdf.py --output runner-documentation.pdf
 
 ## Overview
 
-Divengine Runner is a lightweight execution engine for PHP jobs and flows. A job is just a PHP function that receives a shared associative context array. The runner injects helpers into the context and tracks execution state, logs, and timing.
+Divengine PHP Runner is a lightweight execution engine for PHP jobs and flows. A job is just a PHP function that receives a shared associative context array. The runner injects helpers into the context and tracks execution state, logs, and timing.
 
 ## Install
 
