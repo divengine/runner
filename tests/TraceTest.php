@@ -975,12 +975,17 @@ final class TraceTest extends TestCase
             $context["_exception_pause_token"], $context["_exception_jump_token"], $context["_exception_pause"],
             $context["_exception_jump"]
         );
-        // Messages differ only in random tokens and, for errors, in the PHP
+        // Messages differ only in random tokens, in the times they quote (the two
+        // runs may fall on either side of a second) and, for errors, in the PHP
         // stack trace of the caller (run() or runTraced()).
         $context["_runner_logs"] = array_map(
             fn (array $record): array => [
                 $record["level"],
-                preg_replace(['/(pause|jump)-[0-9a-f]{32}/', '/\[Traceback\].*/s'], ['TOKEN', ''], $record["message"]),
+                preg_replace(
+                    ['/(pause|jump)-[0-9a-f]{32}/', '/\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:[+-]\d{2}:\d{2}|Z)/', '/\[Traceback\].*/s'],
+                    ['TOKEN', 'TIME', ''],
+                    $record["message"]
+                ),
             ],
             $context["_runner_logs"]
         );
