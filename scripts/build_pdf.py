@@ -58,7 +58,7 @@ def load_version() -> str:
 def combine_markdown(files: list[Path], version: str) -> str:
     header = [
         "---",
-        "title: Divengine Runner",
+        "title: Divengine PHP Runner",
         "subtitle: Workflow Runtime and Flow DSL",
         "author: Rafa Rodriguez (@rafageist)",
         f"date: {date.today().isoformat()}",
